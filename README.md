@@ -13,6 +13,7 @@
 [![Code Checks](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/codechecker.yml?style=for-the-badge&label=CODE%20CHECKS&color=5dbb0f)](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/actions)
 [![Tests](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/pytest.yml?style=for-the-badge&label=TESTS&color=5dbb0f)](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/actions)
 [![HACS Validation](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f)](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/actions)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/codeql.yml?style=for-the-badge&label=CodeQL)](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/actions/workflows/codeql.yml)
 [![Ruff](https://img.shields.io/badge/code%20style-ruff-000000?style=for-the-badge)](https://github.com/astral-sh/ruff)
 [![Maintainer](https://img.shields.io/badge/maintainer-%40DonTranQuiL-007ec6?style=for-the-badge)](https://github.com/DonTranQuiL)
 [![Donate](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-ffdd00?style=for-the-badge)](https://ko-fi.com/DonTranQuiL)
@@ -119,6 +120,12 @@ The overview sensor's large attributes (`items`, `history`, `entered`, `exited`)
 | `sensor.*_last_update_time` | Diagnostic timestamp |
 | `device_tracker.*` | Map pins (optional) |
 | `button.*_refresh` | Manual refresh |
+
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/DOT-NL-Chargers-for-Home-Assistant/security/policy) to report a security issue privately.
 
 ## Disclaimer
 
